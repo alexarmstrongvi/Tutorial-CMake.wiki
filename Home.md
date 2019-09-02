@@ -29,4 +29,5 @@ You are encouraged to play with the code and see if it behaves as you expect whe
 
 ## 03_simple_project_structure
 - Add source and header files that get used in an executable
+- If you don't provide include directories to a library, it will not be able to find any files in that directory when building
 
